@@ -6,7 +6,7 @@
 - Serial transport.
 - Packets implementation\*.
 - Complete bitmap packet implementation (empty row, indexed row, bitmap row, repeat count).
-- Event system (EventTarget based).
+- Event system (eventemitter3 based).
 - Image encoding with 3 types of packets (empty space, bitmap, bitmap indexed).
 - Heartbeat support.
 - Print error handling.
@@ -41,3 +41,7 @@
 
 
 \* Implemented partially or needs some tweaks.
+
+## Documentation
+
+Generated from comments, mostly empty: https://multimote.github.io/niimbluelib/
