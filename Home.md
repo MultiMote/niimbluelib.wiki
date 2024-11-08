@@ -18,6 +18,10 @@
 - Headless Bluetooth client for non-browser purposes\*.
 - Command line interface\*.
 
+**🐞 Bugs**:
+
+- Timeout after print finished on serial connection (status check).
+
 **⚒ Todo**:
 
 - Find out how to properly encode bitmap packet. I can't understand purpose of three bytes before "repeat count" byte.
