@@ -25,7 +25,6 @@
 **⚒ Todo**:
 
 - Find out how to properly encode bitmap packet. I can't understand purpose of three bytes before "repeat count" byte.
-- Documenting the protocol (some info I am writing [here](https://gitee-mmote-ru.translate.goog/MultiMote/mmote.ru/src/branch/draft/content/posts/niimbot-proto/index.md?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=ru&_x_tr_pto=wapp), link is temporary).
 - Implement rest of the packets.
 - Support more printers (print tasks).
 - Testing with more printers.
