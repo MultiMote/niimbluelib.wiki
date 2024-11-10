@@ -48,4 +48,4 @@
 
 ## Documentation
 
-Generated from comments, mostly empty: https://multimote.github.io/niimbluelib/
+Generated from comments: https://multimote.github.io/niimbluelib/
