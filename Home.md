@@ -21,6 +21,7 @@
 **🐞 Bugs**:
 
 - Timeout after print finished on serial connection (status check).
+- Printer MAC address have wrong order on some printers.
 
 **⚒ Todo**:
 
