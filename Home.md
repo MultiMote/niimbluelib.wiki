@@ -14,9 +14,10 @@
 - Writing printer settings (sound, auto shutdown time).
 - Abstraction (call helper functions instead of sending packets).
 - Local model library with printers features (printhead resolution, supported paper types ant etc.)\*.
-- Headless serial client for non-browser purposes\*.
-- Headless Bluetooth client for non-browser purposes\*.
-- Command line interface\*.
+- Firmware updating.
+- [Headless serial client for non-browser purposes](https://github.com/MultiMote/niimbluelib-headless).
+- [Headless Bluetooth client for non-browser purposes(https://github.com/MultiMote/niimbluelib-headless).
+- [Command line interface(https://github.com/MultiMote/niimbluelib-headless).
 
 **🐞 Bugs**:
 
