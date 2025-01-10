@@ -14,10 +14,10 @@
 - Writing printer settings (sound, auto shutdown time).
 - Abstraction (call helper functions instead of sending packets).
 - Local model library with printers features (printhead resolution, supported paper types ant etc.)\*.
-- Firmware updating.
+- Firmware updating. You can download firmwares [here](https://dev.mmote.ru/niimbot-fw).
 - [Headless serial client for non-browser purposes](https://github.com/MultiMote/niimbluelib-headless).
-- [Headless Bluetooth client for non-browser purposes(https://github.com/MultiMote/niimbluelib-headless).
-- [Command line interface(https://github.com/MultiMote/niimbluelib-headless).
+- [Headless Bluetooth client for non-browser purposesъ(https://github.com/MultiMote/niimbluelib-headless).
+- [Command line interfaceъ(https://github.com/MultiMote/niimbluelib-headless).
 
 **🐞 Bugs**:
 
