@@ -31,6 +31,7 @@
 - The rest of what I've forgotten.
 
 **❌ Will not be implemented**:
+- Connecting to old B21 printers via WebBluetooth. It has random UUID.
 - Guess the label size by RFID tag - impossible without request to print.niimbot.com. API does not allow CORS requests.
 
   Example:
