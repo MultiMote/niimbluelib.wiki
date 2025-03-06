@@ -31,7 +31,7 @@
 - The rest of what I've forgotten.
 
 **❌ Will not be implemented**:
-- Connecting to old printers via Web Bluetooth. It has random UUID.
+- Connecting to old printers via Web Bluetooth. Old printers have random service UUIDs.
 
   ![image](https://github.com/user-attachments/assets/8bb70aac-e2b3-4014-bb85-0ed121fb28bc)
 
