@@ -15,7 +15,7 @@
 - Abstraction (call helper functions instead of sending packets).
 - Local model library with printers features (printhead resolution, supported paper types ant etc.)\*.
 - Firmware updating. Collected firmwares are hosted [here](https://dev.mmote.ru/niimbot-fw).
-- [Command line interface](https://github.com/MultiMote/niimbluelib-headless).
+- [Command line interface](https://github.com/MultiMote/niimblue-node).
 
 **🐞 Bugs**:
 
