@@ -52,4 +52,4 @@
 
 ## Documentation
 
-https://multimote.github.io/niimbluelib/
+https://niim-docs.pages.dev
