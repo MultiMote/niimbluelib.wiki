@@ -20,6 +20,8 @@ MCU: Artery AT32F403ARCT7
 
 MCU: Artery AT32F403ARCT7
 
+Uses two optical sensors for paper positioning.
+
 [<img src="https://github.com/user-attachments/assets/4fbf3339-398c-432e-9baa-7d76aa9f17f7" width="640">](https://github.com/user-attachments/assets/4fbf3339-398c-432e-9baa-7d76aa9f17f7)
 
 # D110M
