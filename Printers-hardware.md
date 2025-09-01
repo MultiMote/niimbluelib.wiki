@@ -30,6 +30,6 @@ MCU: YiCHiP YC3122-L
 
 [<img src="https://github.com/user-attachments/assets/564bc4b5-9a10-4774-a620-9096e3f17e24" width="640">](https://github.com/user-attachments/assets/564bc4b5-9a10-4774-a620-9096e3f17e24)
 
-Photo taken by Zsolt.
+D110M Photo taken by Zsolt.
 
 Some full teardowns posted on [Boosty](https://boosty.to/multimote).
