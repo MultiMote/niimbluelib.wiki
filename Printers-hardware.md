@@ -32,4 +32,9 @@ MCU: [YiCHiP YC3122-L](http://www.yichip.com/yc3x)
 
 D110M Photo taken by Zsolt.
 
+# D11H
+
+MCU: [YiCHiP YC3122-L](http://www.yichip.com/yc3x)
+
+
 Some full teardowns posted on [Boosty](https://boosty.to/multimote).
