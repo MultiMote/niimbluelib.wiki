@@ -24,7 +24,7 @@
 
 **⚒ Todo**:
 
-- Find out how to properly encode bitmap packet. I can't understand purpose of three bytes before "repeat count" byte.
+- Bitmap packet merging.
 - Implement rest of the packets.
 - Support more printers (print tasks).
 - Testing with more printers.
