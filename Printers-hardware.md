@@ -13,8 +13,12 @@ MCU: [YiCHiP YC3121-L](http://www.yichip.com/yc3x)
 # B21_C2B v40.10
 
 MCU: [Artery AT32F403ARCT7](https://www.arterychip.com/en/product/AT32F403A.jsp)
+Firmware base address: `0x8002000`
 
-[<img src="https://github.com/user-attachments/assets/5ee98981-3741-4cc8-9d8b-ef226e884c5a" width="640">](https://github.com/user-attachments/assets/5ee98981-3741-4cc8-9d8b-ef226e884c5a)
+[<img src="https://github.com/user-attachments/assets/8b34844f-bc99-490e-9537-431590603dce" width="640">](https://github.com/user-attachments/assets/8b34844f-bc99-490e-9537-431590603dce)
+
+[<img src="https://github.com/user-attachments/assets/dec31807-7342-4855-9a15-21b97304d3db" width="640">](https://github.com/user-attachments/assets/dec31807-7342-4855-9a15-21b97304d3dbd)
+
 
 # B21_PRO v3.01
 
