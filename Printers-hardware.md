@@ -3,6 +3,7 @@
 MCU: [YiCHiP YC3121-d](http://www.yichip.com/yc3x)
 
 Firmware base address: `0x8001000`
+
 Firmware file shift: `0`
 
 [<img src="https://github.com/user-attachments/assets/b71fdb55-e4bf-45b4-8e65-95cfec38d743" width="640">](https://github.com/user-attachments/assets/b71fdb55-e4bf-45b4-8e65-95cfec38d743)
