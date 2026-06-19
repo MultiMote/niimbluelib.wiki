@@ -49,7 +49,3 @@
 
 
 \* Implemented partially or needs some tweaks.
-
-## Documentation
-
-https://niim-docs.pages.dev
