@@ -37,7 +37,7 @@
   ![image](https://github.com/user-attachments/assets/8bb70aac-e2b3-4014-bb85-0ed121fb28bc)
 
 
-- Guess the label size by RFID tag - impossible without request to print.niimbot.com. API does not allow CORS requests.
+- Guess the label size by RFID tag on `protocol < 5` printers - impossible without request to print.niimbot.com. API does not allow CORS requests.
 
   Example:
   ```http
