@@ -27,8 +27,6 @@
 
 - Bitmap packet merging.
 - Implement rest of the packets.
-- Support more printers (print tasks).
-- Testing with more printers.
 - The rest of what I've forgotten.
 
 **❌ Will not be implemented**:
