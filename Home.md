@@ -1,21 +1,22 @@
 ## Features
 
-**✅ Currently implemented**:
+**✅ Features**:
 
 - Bluetooth transport.
 - Serial transport.
-- Packets implementation\*.
 - Complete bitmap packet implementation (empty row, indexed row, bitmap row, repeat count).
 - Event system (eventemitter3 based).
 - Image encoding with 3 types of packets (empty space, bitmap, bitmap indexed).
+- Double color printing.
 - Heartbeat support.
 - Print error handling.
 - Reading printer info (model, mac, charge level, etc.)
 - Writing printer settings (sound, auto shutdown time).
 - Abstraction (call helper functions instead of sending packets).
-- Local model library with printers features (printhead resolution, supported paper types ant etc.)\*.
-- Firmware updating. Collected firmwares are hosted [here](https://dev.mmote.ru/niimbot-fw).
+- Local model library with printers features (printhead resolution, supported paper types ant etc.).
+- Firmware updating. Collected firmware images are hosted [here](https://fw.niim.blue).
 - [Command line interface](https://github.com/MultiMote/niimblue-node).
+
 
 **🐞 Bugs**:
 
@@ -46,6 +47,3 @@
   
   { "oneCode" : "LABEL_BARCODE" }
   ```
-
-
-\* Implemented partially or needs some tweaks.
